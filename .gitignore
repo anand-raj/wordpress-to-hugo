@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local secrets
+.env
+
+# WordPress input/output data exports
+10posts.json
+input*.json
+output*.json
+out*.json
+
+# Generated conversion output
+output/
+output*/
+
+# Planning notes
+CONVERSION_PLAN.md

@@ -1,0 +1,9 @@
+{
+  "wordpress_api_url": "https://breakthroughindia.org/wp-json/wp/v2",
+  "input_json": "./10posts.json",
+  "output_base": "./output",
+  "featured_image_timeout": 5000,
+  "log_level": "info",
+  "timezone_offset": "+05:30",
+  "fallback_author": "Breakthrough Science Society"
+}
